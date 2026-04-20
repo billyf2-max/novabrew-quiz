@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaBrew Style Preview - Minimal</title>
+  <style>
+    :root {
+      --bg: #f6f1ea;
+      --surface: rgba(255, 255, 255, 0.82);
+      --text: #2a211c;
+      --muted: #6b5d53;
+      --accent: #8d5b3f;
+      --line: rgba(42, 33, 28, 0.1);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #faf7f3, var(--bg));
+    }
+    .frame {
+      width: min(880px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: 32px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--surface);
+      box-shadow: 0 24px 60px rgba(44, 28, 18, 0.08);
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-family: Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 500;
+    }
+    p {
+      margin: 0;
+      max-width: 620px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    .question {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .question h2 {
+      margin: 0 0 18px;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+    .option {
+      padding: 16px 18px;
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.72);
+    }
+  </style>
+</head>
+<body>
+  <main class="frame">
+    <p class="eyebrow">Minimal Direction</p>
+    <h1>Coffee Taste Profile Quiz</h1>
+    <p>Clean, calm, and premium. This direction feels polished and trustworthy, with soft coffee tones and plenty of breathing room.</p>
+    <section class="question">
+      <p class="eyebrow">Question 2 of 6</p>
+      <h2>Which movie would you most want to rewatch on a rainy afternoon?</h2>
+      <div class="option">An old-school thriller with sharp dialogue and high stakes.</div>
+      <div class="option">A charming rom-com everyone somehow still likes.</div>
+      <div class="option">A comforting classic you already know by heart.</div>
+      <div class="option">An indie film your friends have never heard of.</div>
+    </section>
+  </main>
+</body>
+</html>
