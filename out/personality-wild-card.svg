@@ -1,0 +1,10 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#FFF7EE"/>
+  <circle cx="912" cy="254" r="234" fill="#7DC9C0"/>
+  <circle cx="306" cy="1232" r="282" fill="#F29A5E"/>
+  <path d="M188 420C332 532 452 590 618 642C764 688 866 778 996 936" stroke="#D45D2E" stroke-width="22" stroke-linecap="round"/>
+  <path d="M188 534C296 618 388 666 540 720C698 776 824 878 940 1036" stroke="#7DC9C0" stroke-width="16" stroke-linecap="round"/>
+  <text x="124" y="236" fill="#2C231F" font-family="Georgia, serif" font-size="136">Wild</text>
+  <text x="124" y="360" fill="#2C231F" font-family="Georgia, serif" font-size="136">Card</text>
+  <text x="124" y="1372" fill="#A7542B" font-family="Arial, sans-serif" font-size="42" letter-spacing="10">CURIOUS  PLAYFUL  UNEXPECTED</text>
+</svg>

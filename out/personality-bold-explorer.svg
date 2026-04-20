@@ -1,0 +1,10 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#2D1B15"/>
+  <circle cx="902" cy="294" r="276" fill="#E46F37"/>
+  <circle cx="348" cy="1176" r="330" fill="#5F3223"/>
+  <path d="M304 1118C476 724 642 534 858 362" stroke="#FFD6B0" stroke-width="26" stroke-linecap="round"/>
+  <path d="M508 786C640 710 764 640 914 560" stroke="#F7B87D" stroke-width="18" stroke-linecap="round"/>
+  <text x="96" y="180" fill="#FFF5EA" font-family="Georgia, serif" font-size="132">Bold</text>
+  <text x="96" y="304" fill="#FFF5EA" font-family="Georgia, serif" font-size="132">Explorer</text>
+  <text x="96" y="1360" fill="#FFD6B0" font-family="Arial, sans-serif" font-size="42" letter-spacing="10">INTENSE  CONFIDENT  HIGH-IMPACT</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#FFF1E2"/>
+  <circle cx="312" cy="316" r="238" fill="#F0B37E"/>
+  <circle cx="912" cy="1132" r="270" fill="#E6A06E"/>
+  <path d="M146 804C280 756 384 732 514 732C658 732 790 770 1040 920" stroke="#9B6245" stroke-width="28" stroke-linecap="round"/>
+  <path d="M146 926C320 854 478 826 690 866C810 888 912 940 1038 1032" stroke="#C47E55" stroke-width="18" stroke-linecap="round"/>
+  <text x="120" y="1168" fill="#5A3627" font-family="Georgia, serif" font-size="124">Cozy</text>
+  <text x="120" y="1288" fill="#5A3627" font-family="Georgia, serif" font-size="124">Classic</text>
+  <text x="120" y="192" fill="#A25E39" font-family="Arial, sans-serif" font-size="42" letter-spacing="10">WARM  RITUAL-DRIVEN  FAMILIAR</text>
+</svg>
